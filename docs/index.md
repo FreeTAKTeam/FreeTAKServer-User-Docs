@@ -5,12 +5,20 @@
 
 FreeTAKServer (FTS) is a Python3 implementation of a TAK Server.
 
+!!! warning "Maintainer notice (December 26, 2026): Python FTS status and future Rust rewrite"
+    I no longer have the capacity or intention to maintain the existing Python implementation. It should therefore be regarded as legacy software. Users should not assume that the current releases will receive security patches, dependency updates, or other maintenance from me, and should assess the risks of continuing to operate them, particularly on Internet-facing systems.
+
+    My long-term intention is to rewrite FreeTAKServer in Rust. This is a future direction, not an active release commitment, and I am not announcing a delivery date.
+
+    My main development effort today is [R3AKT](https://freetakteam.github.io/R3AKT/), which aims to be the spiritual successor of FTS, building on its original vision with expanded capabilities. It is not presented as a drop-in replacement for Python FTS.
+
+    Thank you to everyone who has contributed to FTS, used it, and taken the time to report issues over the years.
+
+    See [maintainer notice #757](https://github.com/FreeTAKTeam/FreeTakServer/issues/757).
+
 ## Quick Start
 
-The easiest way to install FTS is to use our Ansible based ZeroTouch Installer.
-
-There are two recommended platforms.
-you may be able to simply use one of the following:
+The following historical installation instructions are retained for reference for existing deployments. They are not a recommendation to start a new Python FTS deployment. The old Ansible-based ZeroTouch Installer and its dependencies are not guaranteed to work or receive security updates.
 
 ### Cloud: DigitalOcean 
 
@@ -75,20 +83,15 @@ provides Situational Awareness and other capabilities such as:
 - Pushing of information (video streams, certifications, etc.) to clients
 - Component based architecture
 
-The following features are in the pipeline  for the 2.x family:
+The historical roadmap for the 2.x family included:
 
  - Cloud Management
  - ... Much more!
 
-Check out our [roadmap](https://github.com/FreeTAKTeam/FreeTakServer/milestones?direction=asc&sort=due_date&state=open) to see everything we have planned.
+See the [historical roadmap](https://github.com/FreeTAKTeam/FreeTakServer/milestones?direction=asc&sort=due_date&state=open) for earlier plans; these do not represent current commitments.
 
 ## Community
-This project is currently in the *Early Production Stage*.
-
-If you have any issues, don't hesitate to [bring them up](https://github.com/Tapawingo/FreeTakServer/issues).
-Ensure that you have read the documentation and our [FAQ](About/FAQ.md).
-FreeTAKServer is in constant development.
-Subscribe to the [pip RSS](https://pypi.org/rss/project/freetakserver/releases.xml) to stay updated on all recent changes.
+The Python implementation is legacy software and is no longer actively maintained by the original maintainer. [Issues may still be reported](https://github.com/FreeTAKTeam/FreeTakServer/issues), but maintenance is not assured. Use [GitHub's private security reporting](https://github.com/FreeTAKTeam/FreeTakServer/security/advisories) for vulnerabilities.
 
 ### FreeTAKTeam
 We are FreeTAKTeam, a group of individuals passionate about democratizing Situational Awareness through the power of technology.
@@ -110,14 +113,7 @@ To discuss with our active developers, you may use:
 - Are you a fellow Redditor? Join us on the [TAK subreddit](https://www.reddit.com/r/ATAK/)!
 
 ### Donate Back
-The FreeTAKTeam is working daily developing an open solution.
-We plan to do more than just replicating the functionalities of the legacy TAK server.
-Check out our road map [roadmap](https://github.com/FreeTAKTeam/FreeTakServer/milestones?direction=asc&sort=due_date&state=open) to see what is currently in the works.
-It includes a lot of cool ideas.
-
-We are doing it for free because
-we believe that donating personal time to a cause is an endeavor that is worthy per se.
-However, part-time, we are also funding resources dedicated to:
+FTS was developed as an open solution through volunteer effort. Historically, contributions supported:
 
 - Maintaining public and testing servers
 - Investing in different technologies for R&D
@@ -136,13 +132,7 @@ You can also support the project by buying one of our [T-Shirts](http://tee.pub/
 
 ### Public Instance
 
-[![DigitalOcean Referral Badge](https://web-platforms.sfo2.cdn.digitaloceanspaces.com/WWW/Badge%201.svg)](https://www.digitalocean.com/?refcode=f107fe7b7131&utm_campaign=Referral_Invite&utm_medium=Referral_Program&utm_source=badge)
-
-We support a public instance of FTS hosted by DigitalOcean.
-
-- download the configuration [here](assets/fts-official-pub.zip)
-- use the Import Manager in `ATAK` to import the configuration.
-- for a full tutorial see the [article](About/PubServer.md)
+The former public FTS demo is no longer recommended. Its current availability, operator and maintenance status have not been verified. See the [Public Server notice](About/PubServer.md).
 
 !!! warning
     The documentation for FTS is a work-in-progress.
